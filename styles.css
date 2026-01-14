@@ -1,0 +1,84 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    margin: 0;
+}
+
+/* Encabezado */
+#encabezado {
+    background-color: #2fa4d9;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.titulo {
+    font-size: 26px;
+    font-weight: bold;
+}
+
+/* Proyectos / Servicios */
+#proyectos {
+    padding: 20px;
+}
+
+.proyecto {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #cccccc;
+}
+
+.subtitulo {
+    font-size: 18px;
+    color: #2fa4d9;
+}
+
+.img-proyecto {
+    width: 100%;
+    max-width: 300px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Contacto */
+#contacto {
+    padding: 20px;
+    background-color: #e6f4fb;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 8px;
+}
+
+button {
+    background-color: #2fa4d9;
+    color: white;
+    border: none;
+    padding: 10px;
+}
+
+/* Pie de página */
+#footer {
+    background-color: #333333;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+#footer a {
+    color: #2fa4d9;
+    text-decoration: none;
+}
+
+/* Diseño responsivo */
+@media (max-width: 600px) {
+    .titulo {
+        font-size: 22px;
+    }
+
+    body {
+        font-size: 14px;
+    }
+}
